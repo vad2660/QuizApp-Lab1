@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="true_button">Правда</string>
+    <string name="false_button">Неправда</string>
+    <string name="next_button_desc">Наступне питання</string>
+    <string name="prev_button_desc">Попереднє питання</string>
+
+    <string name="correct_toast">Правильно!</string>
+    <string name="incorrect_toast">Неправильно!</string>
+    <string name="answer_correct_prefix">Правильна відповідь: </string>
+    <string name="answer_incorrect_prefix">Неправильна відповідь: </string>
+    <string name="score_format">Бали: %1$d / %2$d</string>
+    <string name="quiz_finished">Опитування завершено! Ваш результат: %1$d з %2$d</string>
+    <string name="restart_button">Почати знову</string>
+
+    <!-- Розширена база питань (10 шт.) -->
+    <string name="q1">HTTPS використовує шифрування TLS для захисту трафіку?</string>
+    <string name="q2">Протокол HTTP за замовчуванням шифрує всі дані?</string>
+    <string name="q3">Двофакторна автентифікація (2FA) підвищує безпеку облікового запису?</string>
+    <string name="q4">Пароль "123456" вважається криптостійким?</string>
+    <string name="q5">SQL-ін\'єкція дозволяє зловмиснику впливати на запити до бази даних?</string>
+    <string name="q6">Фішинг — це метод соціальної інженерії?</string>
+    <string name="q7">Алгоритм MD5 сьогодні вважається безпечним для зберігання паролів?</string>
+    <string name="q8">VPN створює зашифрований тунель для мережевого трафіку?</string>
+    <string name="q9">Відкритий Wi-Fi у кафе завжди є безпечним для банківських операцій?</string>
+    <string name="q10">Принцип найменших привілеїв обмежує права користувача необхідним мінімумом?</string>
+
+    <!-- Відповіді -->
+    <string name="a1">Правда. HTTPS працює поверх TLS/SSL.</string>
+    <string name="a2">Неправда. HTTP передає дані у відкритому вигляді.</string>
+    <string name="a3">Правда. 2FA додає другий фактор перевірки особи.</string>
+    <string name="a4">Неправда. Такий пароль миттєво підбирається.</string>
+    <string name="a5">Правда. Через небезпечну конкатенацію рядків у SQL-запитах.</string>
+    <string name="a6">Правда. Зловмисники маскуються під довірені сервіси.</string>
+    <string name="a7">Неправда. MD5 вразливий до колізій і швидкого перебору.</string>
+    <string name="a8">Правда. Дані шифруються між клієнтом і VPN-сервером.</string>
+    <string name="a9">Неправда. Можливі атаки типу Man-in-the-Middle (MitM).</string>
+    <string name="a10">Правда. Це зменшує можливі збитки при компрометації.</string>
+</resources>
